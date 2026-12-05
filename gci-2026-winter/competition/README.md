@@ -322,7 +322,7 @@ plt.show()
 
 **ポジション別の身体能力の相対評価**
 
-![ポジション別の身体能力を全選手の平均・標準偏差で標準化したヒートマップ。タイム系は符号反転済み](images/2026-12-05-position-zscore-heatmap.png)
+<a href="images/2026-12-05-position-zscore-heatmap.png"><img src="images/2026-12-05-position-zscore-heatmap.png" alt="ポジション別の身体能力を全選手の平均・標準偏差で標準化したヒートマップ。タイム系は符号反転済み" width="560"></a>
 
 本人が提供した分析結果のヒートマップ。0を中心に正負を色分けし、タイム系は速い側が正になるように符号を反転しています。
 身長・体重の正の値は「大きい」ことを表します。空白セルは評価値が得られていない箇所で、0とは区別します。
@@ -339,7 +339,7 @@ plt.show()
 
 **ポジション配置の参考図**
 
-![攻撃側を青、守備側を茶色で示したアメリカンフットボールのポジション配置の参考図](images/football-position-reference.png)
+<a href="images/football-position-reference.png"><img src="images/football-position-reference.png" alt="攻撃側を青、守備側を茶色で示したアメリカンフットボールのポジション配置の参考図" width="400"></a>
 
 本人提供の参考図。ポジションの位置関係を確認するために掲載しています。図中の表記は分析データの分類と完全には一致しません。
 
