@@ -8,14 +8,14 @@ GCI Summer／Winterを通じて学んだデータサイエンスとPythonの学�
 | 講座 | 学習内容 | 状況・記録 |
 | --- | --- | --- |
 | [GCI Basic 2026 Summer](gci-basic-2026-summer/README.md) | Pythonの基本文法、データの前処理・可視化、重回帰分析 | **修了** · [修了証（PDF）](gci-basic-2026-summer/certificates/Certificate.pdf) |
-| [GCI 2026 Winter](gci-2026-winter/README.md) | Pythonによる分析から機械学習・データ活用へ（予定を含む） | **受講中・コンペに参加中** · [コンペでの実践](gci-2026-winter/README.md#コンペでの実践) |
+| [GCI 2026 Winter](gci-2026-winter/README.md) | Pythonによる分析から機械学習・データ活用へ（予定を含む） | **受講中・コンペ終了** · [コンペでの実践](gci-2026-winter/README.md#コンペでの実践) |
 
 ## 現在の取り組み
 
-GCI Winterのコンペで、Basic版のCSVを提出しました（2026年12月1日時点）。
-ポジション内で標準化した身長・体重・運動能力の8項目について、水準別にドラフト指名率を比較しました。40ヤード走では人数の多い区間でも、相対的に速い選手ほど指名率が高い傾向が見られました。指名率が急変した区間については、人数やポジションの内訳も調べました。
+GCI Winterのコンペは2026年12月15日に終了しました。今後は自主学習でドラフト指名予測モデルの改善に取り組みます。
 
-[コンペの学習記録（11月28日〜12月17日）](gci-2026-winter/competition/README.md) · [人数とポジション構成から指名率を再評価](gci-2026-winter/competition/README.md#2026-12-17)
+- [コンペ期間中の学習記録（11月28日〜12月15日）](gci-2026-winter/competition/README.md) — 探索的データ分析（EDA）を中心に、選手の身体能力とドラフト指名の関係を調べました。
+- [コンペ終了後の自主学習（12月16日〜）](gci-2026-winter/self-study/README.md) — EDAの振り返りとモデル改善の記録
 
 Notebookはまだこのリポジトリに掲載していません。Winterの修了証は、講座終了後、修了・発行を確認してから追加します。
 
