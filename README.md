@@ -1,21 +1,22 @@
 # GCI Learning Portfolio
 
 GCI Summer／Winterを通じて学んだデータサイエンスとPythonの学習ポートフォリオです。
-講座ごとの学習内容と、コンペでの実践・修了証をまとめています。
+講座ごとの学習内容と、コンペでの実践・自主学習・修了証をまとめています。
 
 ## 講座と学び
 
 | 講座 | 学習内容 | 状況・記録 |
 | --- | --- | --- |
 | [GCI Basic 2026 Summer](gci-basic-2026-summer/README.md) | Pythonの基本文法、データの前処理・可視化、重回帰分析 | **修了** · [修了証（PDF）](gci-basic-2026-summer/certificates/Certificate.pdf) |
-| [GCI 2026 Winter](gci-2026-winter/README.md) | Pythonによる分析から機械学習・データ活用へ（予定を含む） | **受講中・コンペに参加中** · [コンペでの実践](gci-2026-winter/README.md#コンペでの実践) |
+| [GCI 2026 Winter](gci-2026-winter/README.md) | 欠損値の分析、ポジション内での標準化、ドラフト指名率の比較 | **受講中・コンペ終了** · [自主学習](gci-2026-winter/self-study/README.md) |
 
-## 現在の取り組み
+## Winterでの実践｜NFLドラフト指名予測
 
-GCI Winterのコンペで、Basic版のCSVを提出しました（2026年12月1日時点）。
-ポジション内で標準化した身長・体重・運動能力の8項目について、水準別にドラフト指名率を比較しました。40ヤード走では人数の多い区間でも、相対的に速い選手ほど指名率が高い傾向が見られました。指名率が急変した区間については、人数やポジションの内訳も調べました。
+[コンペ期間中の学習記録](gci-2026-winter/competition/README.md)（2026年11月28日〜12月15日）
 
-[コンペの学習記録（11月28日〜12月17日）](gci-2026-winter/competition/README.md) · [人数とポジション構成から指名率を再評価](gci-2026-winter/competition/README.md#2026-12-17)
+[コンペ終了後の自主学習・モデル改善](gci-2026-winter/self-study/README.md)（2026年12月16日〜）
+
+## Notebook・修了証
 
 Notebookはまだこのリポジトリに掲載していません。Winterの修了証は、講座終了後、修了・発行を確認してから追加します。
 
