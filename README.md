@@ -12,18 +12,9 @@ GCI Summer／Winterを通じて学んだデータサイエンスとPythonの学�
 
 ## Winterでの実践｜NFLドラフト指名予測
 
-### [コンペ期間中の学習記録](gci-2026-winter/competition/README.md)（2026年11月28日〜12月15日）
+[コンペ期間中の学習記録](gci-2026-winter/competition/README.md)（2026年11月28日〜12月15日）
 
-12月1日にBasic版のCSVを提出しました。コンペ期間中は、探索的データ分析（EDA）を中心にデータの特徴を調べました。
-
-- [ポジション別の欠損率](gci-2026-winter/competition/README.md#2026-12-03)を確認し、ポジションや測定種目による違いを調べました。
-- [同じポジション内で走力を標準化](gci-2026-winter/competition/README.md#2026-12-10)し、指名選手と非指名選手の分布を箱ひげ図で比較しました。
-- [走力を6段階に分けて](gci-2026-winter/competition/README.md#2026-12-14)、各水準の選手数と指名率を集計しました。
-
-### [コンペ終了後の自主学習](gci-2026-winter/self-study/README.md)（2026年12月16日〜）
-
-- **EDAの振り返り** — [8項目の水準別指名率](gci-2026-winter/self-study/README.md#2026-12-16)を比較し、[区間ごとの人数とポジション構成](gci-2026-winter/self-study/README.md#2026-12-17)を確認しました。
-- **今後の取り組み** — EDAを一区切りとし、予測モデルの改善に取り組みます。変更前後のAUCを同じ検証条件で比較します。
+[コンペ終了後の自主学習・モデル改善](gci-2026-winter/self-study/README.md)（2026年12月16日〜）
 
 ## Notebook・修了証
 
